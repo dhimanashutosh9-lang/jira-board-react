@@ -1,0 +1,9 @@
+.task_status {
+  font-size: 16px;
+  font-weight: 500;
+  border: 1px solid #dfe3e6;
+  border-radius: 5px;
+  width: 200px;
+  height: 40px;
+  padding: 0 5px;
+}
